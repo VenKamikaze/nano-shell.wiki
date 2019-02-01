@@ -83,7 +83,9 @@ The available nano-shell functions are listed below.
 * [work_peer_list](#work_peer_list)
 
 
-## account_create
+## account_create  
+
+```
 ===========================================================
 Function Name: account_create
 -----------------------------------------------------------
@@ -100,9 +102,12 @@ Parameters:
  (1) Description: 
   The wallet UUID to create the account within
 ===========================================================
+```
 
 
-## accounts_create
+## accounts_create  
+
+```
 ===========================================================
 Function Name: accounts_create
 -----------------------------------------------------------
@@ -129,9 +134,12 @@ Parameters:
   Set to true to enable work generation by default after
   creating accounts. Default is false.
 ===========================================================
+```
 
 
-## allow_unsafe_commands
+## allow_unsafe_commands  
+
+```
 ===========================================================
 Function Name: allow_unsafe_commands
 -----------------------------------------------------------
@@ -144,9 +152,12 @@ Description:  Many of the functions in this script require a special environment
 Parameters:
 None
 ===========================================================
+```
 
 
-## available_supply
+## available_supply  
+
+```
 ===========================================================
 Function Name: available_supply
 -----------------------------------------------------------
@@ -159,9 +170,12 @@ Returns:  Number
 Parameters:
 None
 ===========================================================
+```
 
 
-## block_count
+## block_count  
+
+```
 ===========================================================
 Function Name: block_count
 -----------------------------------------------------------
@@ -174,9 +188,12 @@ Returns:  JSON from node RPC
 Parameters:
 None
 ===========================================================
+```
 
 
-## block_info
+## block_info  
+
+```
 ===========================================================
 Function Name: block_info
 -----------------------------------------------------------
@@ -192,9 +209,12 @@ Parameters:
  (1) Description: 
   The block hash to retrieve detail about
 ===========================================================
+```
 
 
-## block_info_account_balance
+## block_info_account_balance  
+
+```
 ===========================================================
 Function Name: block_info_account_balance
 -----------------------------------------------------------
@@ -212,9 +232,12 @@ Parameters:
  (1) Description: 
   The block hash to 
 ===========================================================
+```
 
 
-## block_info_amount
+## block_info_amount  
+
+```
 ===========================================================
 Function Name: block_info_amount
 -----------------------------------------------------------
@@ -231,9 +254,12 @@ Parameters:
  (1) Description: 
   The block hash to query
 ===========================================================
+```
 
 
-## block_info_amount_mnano
+## block_info_amount_mnano  
+
+```
 ===========================================================
 Function Name: block_info_amount_mnano
 -----------------------------------------------------------
@@ -250,9 +276,12 @@ Parameters:
  (1) Description: 
   The block hash to query
 ===========================================================
+```
 
 
-## block_info_previous_hash
+## block_info_previous_hash  
+
+```
 ===========================================================
 Function Name: block_info_previous_hash
 -----------------------------------------------------------
@@ -268,9 +297,12 @@ Parameters:
  (1) Description: 
   The block hash to retrieve the predecessor for
 ===========================================================
+```
 
 
-## bootstrap_lazy
+## bootstrap_lazy  
+
+```
 ===========================================================
 Function Name: bootstrap_lazy
 -----------------------------------------------------------
@@ -283,9 +315,12 @@ Returns:  Text (started) or empty if failure
 Parameters:
 None
 ===========================================================
+```
 
 
-## bootstrap_status
+## bootstrap_status  
+
+```
 ===========================================================
 Function Name: bootstrap_status
 -----------------------------------------------------------
@@ -300,9 +335,12 @@ Returns:  JSON from the node RPC
 Parameters:
 None
 ===========================================================
+```
 
 
-## broadcast_block
+## broadcast_block  
+
+```
 ===========================================================
 Function Name: broadcast_block
 -----------------------------------------------------------
@@ -318,9 +356,12 @@ Parameters:
  (1) Description: 
   The JSON block to broadcast.
 ===========================================================
+```
 
 
-## changerep_block
+## changerep_block  
+
+```
 ===========================================================
 Function Name: changerep_block
 -----------------------------------------------------------
@@ -347,9 +388,12 @@ Parameters:
   $account
 -----------------------------------------------------------
 ===========================================================
+```
 
 
-## check_dependencies
+## check_dependencies  
+
+```
 ===========================================================
 Function Name: check_dependencies
 -----------------------------------------------------------
@@ -361,9 +405,12 @@ Returns:  Text to stderr if dependency missing and return code (0 is success)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## __create_changerep_block_privkey
+## __create_changerep_block_privkey  
+
+```
 ===========================================================
 Function Name: __create_changerep_block_privkey
 -----------------------------------------------------------
@@ -395,9 +442,12 @@ Parameters:
   The representative to set
   for <$dest_account_address>
 ===========================================================
+```
 
 
-## __create_open_block_privkey
+## __create_open_block_privkey  
+
+```
 ===========================================================
 Function Name: __create_open_block_privkey
 -----------------------------------------------------------
@@ -433,9 +483,12 @@ Parameters:
   The representative to set for the 
   newly opened $dest_account_address
 ===========================================================
+```
 
 
-## __create_open_block_wallet
+## __create_open_block_wallet  
+
+```
 ===========================================================
 Function Name: __create_open_block_wallet
 -----------------------------------------------------------
@@ -475,9 +528,12 @@ Parameters:
   The representative to set for the 
   newly opened $dest_account_address
 ===========================================================
+```
 
 
-## __create_receive_block_privkey
+## __create_receive_block_privkey  
+
+```
 ===========================================================
 Function Name: __create_receive_block_privkey
 -----------------------------------------------------------
@@ -514,9 +570,12 @@ Parameters:
  (4) Description: 
   The representative for <$dest_account_address>
 ===========================================================
+```
 
 
-## __create_send_block_privkey
+## __create_send_block_privkey  
+
+```
 ===========================================================
 Function Name: __create_send_block_privkey
 -----------------------------------------------------------
@@ -552,9 +611,12 @@ Parameters:
  (4) Description: 
   The amount of nano (RAW) to send.
 ===========================================================
+```
 
 
-## debug
+## debug  
+
+```
 ===========================================================
 Function Name: debug
 -----------------------------------------------------------
@@ -562,9 +624,12 @@ Description:  If debug flag is enabled, will output logging and stdout where use
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## determine_network
+## determine_network  
+
+```
 ===========================================================
 Function Name: determine_network
 -----------------------------------------------------------
@@ -578,9 +643,12 @@ Returns:  Text (PROD,BETA,OTHER)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## error
+## error  
+
+```
 ===========================================================
 Function Name: error
 -----------------------------------------------------------
@@ -590,9 +658,12 @@ Returns:  Text to stderr
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## __find_dependency
+## __find_dependency  
+
+```
 ===========================================================
 Function Name: __find_dependency
 -----------------------------------------------------------
@@ -605,9 +676,12 @@ Returns:  Text (path to binary executable if found) and return code (0 is succes
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## generate_spam_and_broadcast
+## generate_spam_and_broadcast  
+
+```
 ===========================================================
 Function Name: generate_spam_and_broadcast
 -----------------------------------------------------------
@@ -637,9 +711,12 @@ Parameters:
   Note: can be specified in environment variable
   named BLOCKS_TO_CREATE for backwards compatibility.
 ===========================================================
+```
 
 
-## generate_spam_and_broadcast_until_stopped
+## generate_spam_and_broadcast_until_stopped  
+
+```
 ===========================================================
 Function Name: generate_spam_and_broadcast_until_stopped
 -----------------------------------------------------------
@@ -671,9 +748,12 @@ Parameters:
   the value set in the environment variable
   named BLOCKS_TO_CREATE, otherwise defaults to 1
 ===========================================================
+```
 
 
-## generate_spam_sends_to_file
+## generate_spam_sends_to_file  
+
+```
 ===========================================================
 Function Name: generate_spam_sends_to_file
 -----------------------------------------------------------
@@ -714,9 +794,12 @@ Parameters:
   If not specified, will default to your $TMPDIR
   in a file named 'block_store_temp.XXXXX'
 ===========================================================
+```
 
 
-## __generate_spam_send_to_file
+## __generate_spam_send_to_file  
+
+```
 ===========================================================
 Function Name: __generate_spam_send_to_file
 -----------------------------------------------------------
@@ -739,9 +822,12 @@ Parameters:
  (3) Description: 
   The destination account address
 ===========================================================
+```
 
 
-## generate_work
+## generate_work  
+
+```
 ===========================================================
 Function Name: generate_work
 -----------------------------------------------------------
@@ -762,9 +848,12 @@ Parameters:
   Can be set to 0 (false) to prevent farming
   off the work generation to any work peers
 ===========================================================
+```
 
 
-## get_account_info
+## get_account_info  
+
+```
 ===========================================================
 Function Name: get_account_info
 -----------------------------------------------------------
@@ -781,9 +870,12 @@ Parameters:
  (1) Description: 
   The nano account address to query
 ===========================================================
+```
 
 
-## get_account_pending
+## get_account_pending  
+
+```
 ===========================================================
 Function Name: get_account_pending
 -----------------------------------------------------------
@@ -799,9 +891,12 @@ Parameters:
  (1) Description: 
   The nano account address to query
 ===========================================================
+```
 
 
-## get_account_public_key
+## get_account_public_key  
+
+```
 ===========================================================
 Function Name: get_account_public_key
 -----------------------------------------------------------
@@ -817,9 +912,12 @@ Parameters:
  (1) Description: 
   The nano account address to query
 ===========================================================
+```
 
 
-## get_account_representative
+## get_account_representative  
+
+```
 ===========================================================
 Function Name: get_account_representative
 -----------------------------------------------------------
@@ -835,9 +933,12 @@ Parameters:
  (1) Description: 
   The nano account address to query
 ===========================================================
+```
 
 
-## get_balance_from_account
+## get_balance_from_account  
+
+```
 ===========================================================
 Function Name: get_balance_from_account
 -----------------------------------------------------------
@@ -854,9 +955,12 @@ Parameters:
  (1) Description: 
   The nano account address to query
 ===========================================================
+```
 
 
-## get_frontier_hash_from_account
+## get_frontier_hash_from_account  
+
+```
 ===========================================================
 Function Name: get_frontier_hash_from_account
 -----------------------------------------------------------
@@ -873,9 +977,12 @@ Parameters:
  (1) Description: 
   The nano account address to query
 ===========================================================
+```
 
 
-## get_nano_functions_md5sum
+## get_nano_functions_md5sum  
+
+```
 ===========================================================
 Function Name: get_nano_functions_md5sum
 -----------------------------------------------------------
@@ -887,9 +994,12 @@ Returns:  md5sum of nano-shell
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## get_nano_version_major
+## get_nano_version_major  
+
+```
 ===========================================================
 Function Name: get_nano_version_major
 -----------------------------------------------------------
@@ -901,9 +1011,12 @@ Returns:  Number (major version of node)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## get_nano_version_minor
+## get_nano_version_minor  
+
+```
 ===========================================================
 Function Name: get_nano_version_minor
 -----------------------------------------------------------
@@ -915,9 +1028,12 @@ Returns:  Number (minor version of node)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## get_peers
+## get_peers  
+
+```
 ===========================================================
 Function Name: get_peers
 -----------------------------------------------------------
@@ -930,9 +1046,12 @@ Returns:  JSON from node RPC
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## is_integer
+## is_integer  
+
+```
 ===========================================================
 Function Name: is_integer
 -----------------------------------------------------------
@@ -951,9 +1070,12 @@ Parameters:
  (1) Description: 
   The input string to check.
 ===========================================================
+```
 
 
-## is_local_and_remote_block_counts_similar
+## is_local_and_remote_block_counts_similar  
+
+```
 ===========================================================
 Function Name: is_local_and_remote_block_counts_similar
 -----------------------------------------------------------
@@ -976,9 +1098,12 @@ Parameters:
   specified by this parameter (positive or negative).
   If no value specified, defaults to 0.01% of remote_block_count average.
 ===========================================================
+```
 
 
-## is_node_up
+## is_node_up  
+
+```
 ===========================================================
 Function Name: is_node_up
 -----------------------------------------------------------
@@ -992,9 +1117,12 @@ Returns:  Text and return code (0 is UP, 1 is DOWN)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## is_version_equal_or_greater
+## is_version_equal_or_greater  
+
+```
 ===========================================================
 Function Name: is_version_equal_or_greater
 -----------------------------------------------------------
@@ -1015,9 +1143,12 @@ Parameters:
  (2) Description: 
   The minor version to compare
 ===========================================================
+```
 
 
-## nano_shell_help
+## nano_shell_help  
+
+```
 ===========================================================
 Function Name: nano_shell_help
 -----------------------------------------------------------
@@ -1034,9 +1165,12 @@ Parameters:
   Specify a particular function_name to retrieve detailed help on using that function_name.
   If nothing is specified, this will default to showing a summary list of all available functions.
 ===========================================================
+```
 
 
-## __nano_shell_help_detail
+## __nano_shell_help_detail  
+
+```
 ===========================================================
 Function Name: __nano_shell_help_detail
 -----------------------------------------------------------
@@ -1046,9 +1180,12 @@ Description:  (Internal function)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## __nano_shell_help_parameters
+## __nano_shell_help_parameters  
+
+```
 ===========================================================
 Function Name: __nano_shell_help_parameters
 -----------------------------------------------------------
@@ -1058,9 +1195,12 @@ Description:  (Internal function)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## nano_statistics
+## nano_statistics  
+
+```
 ===========================================================
 Function Name: nano_statistics
 -----------------------------------------------------------
@@ -1073,9 +1213,12 @@ Returns:  JSON from node RPC
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## nano_version
+## nano_version  
+
+```
 ===========================================================
 Function Name: nano_version
 -----------------------------------------------------------
@@ -1088,9 +1231,12 @@ Returns:  JSON from node RPC
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## nano_version_number
+## nano_version_number  
+
+```
 ===========================================================
 Function Name: nano_version_number
 -----------------------------------------------------------
@@ -1103,9 +1249,12 @@ Returns:  Decimal version number (major.minor)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## open_block
+## open_block  
+
+```
 ===========================================================
 Function Name: open_block
 -----------------------------------------------------------
@@ -1113,9 +1262,12 @@ Description:  No help available for this function.
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## pending_exists
+## pending_exists  
+
+```
 ===========================================================
 Function Name: pending_exists
 -----------------------------------------------------------
@@ -1131,9 +1283,12 @@ Parameters:
  (1) Description: 
   The block hash to check
 ===========================================================
+```
 
 
-## print_warning
+## print_warning  
+
+```
 ===========================================================
 Function Name: print_warning
 -----------------------------------------------------------
@@ -1141,9 +1296,12 @@ Description:  Prints a warning if using this script on the mainnet.
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## query_deterministic_keys
+## query_deterministic_keys  
+
+```
 ===========================================================
 Function Name: query_deterministic_keys
 -----------------------------------------------------------
@@ -1170,9 +1328,12 @@ Parameters:
  (2) Description: 
   The number of accounts to show
 ===========================================================
+```
 
 
-## query_deterministic_keys_text
+## query_deterministic_keys_text  
+
+```
 ===========================================================
 Function Name: query_deterministic_keys_text
 -----------------------------------------------------------
@@ -1197,9 +1358,12 @@ Parameters:
  (2) Description: 
   The number of accounts to show
 ===========================================================
+```
 
 
-## raw_to_mnano
+## raw_to_mnano  
+
+```
 ===========================================================
 Function Name: raw_to_mnano
 -----------------------------------------------------------
@@ -1214,9 +1378,12 @@ Parameters:
  (1) Description: 
   The raw nano amount to convert into MNano
 ===========================================================
+```
 
 
-## receive_block
+## receive_block  
+
+```
 ===========================================================
 Function Name: receive_block
 -----------------------------------------------------------
@@ -1242,9 +1409,12 @@ Parameters:
   The account to receive the funds
 -----------------------------------------------------------
 ===========================================================
+```
 
 
-## remote_block_count
+## remote_block_count  
+
+```
 ===========================================================
 Function Name: remote_block_count
 -----------------------------------------------------------
@@ -1259,9 +1429,12 @@ Returns:  Number (processed blocks average from remote APIs)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## remote_block_count_mynanoninja
+## remote_block_count_mynanoninja  
+
+```
 ===========================================================
 Function Name: remote_block_count_mynanoninja
 -----------------------------------------------------------
@@ -1276,9 +1449,12 @@ Returns:  Number (processed blocks)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## remote_block_count_nanocrawler
+## remote_block_count_nanocrawler  
+
+```
 ===========================================================
 Function Name: remote_block_count_nanocrawler
 -----------------------------------------------------------
@@ -1299,9 +1475,12 @@ Returns:  Number (processed blocks)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## remote_block_count_nanomeltingice
+## remote_block_count_nanomeltingice  
+
+```
 ===========================================================
 Function Name: remote_block_count_nanomeltingice
 -----------------------------------------------------------
@@ -1317,9 +1496,12 @@ Returns:  Number (processed blocks)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## remote_block_count_nanonodeninja
+## remote_block_count_nanonodeninja  
+
+```
 ===========================================================
 Function Name: remote_block_count_nanonodeninja
 -----------------------------------------------------------
@@ -1335,9 +1517,12 @@ Returns:  Number (processed blocks)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## remote_block_count_nanowatch
+## remote_block_count_nanowatch  
+
+```
 ===========================================================
 Function Name: remote_block_count_nanowatch
 -----------------------------------------------------------
@@ -1351,9 +1536,12 @@ Returns:  Number (processed blocks)
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## search_pending
+## search_pending  
+
+```
 ===========================================================
 Function Name: search_pending
 -----------------------------------------------------------
@@ -1370,9 +1558,12 @@ Parameters:
  (1) Description: 
   The wallet to scan
 ===========================================================
+```
 
 
-## send_block
+## send_block  
+
+```
 ===========================================================
 Function Name: send_block
 -----------------------------------------------------------
@@ -1404,9 +1595,12 @@ Parameters:
   to the $destaccount
 -----------------------------------------------------------
 ===========================================================
+```
 
 
-## stop_node
+## stop_node  
+
+```
 ===========================================================
 Function Name: stop_node
 -----------------------------------------------------------
@@ -1418,9 +1612,12 @@ Returns:  JSON from the node RPC
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## strip_block
+## strip_block  
+
+```
 ===========================================================
 Function Name: strip_block
 -----------------------------------------------------------
@@ -1436,9 +1633,12 @@ Parameters:
  (1) Description: 
   Block result from node RPC for stripping.
 ===========================================================
+```
 
 
-## trim
+## trim  
+
+```
 ===========================================================
 Function Name: trim
 -----------------------------------------------------------
@@ -1451,9 +1651,12 @@ Returns:  The input trimmed
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## unregex
+## unregex  
+
+```
 ===========================================================
 Function Name: unregex
 -----------------------------------------------------------
@@ -1468,9 +1671,12 @@ Parameters:
  (1) Description: 
   The string to parse and escape.
 ===========================================================
+```
 
 
-## update_nano_functions
+## update_nano_functions  
+
+```
 ===========================================================
 Function Name: update_nano_functions
 -----------------------------------------------------------
@@ -1497,9 +1703,12 @@ Parameters:
   but you can pull the 'testing' version
   or even 'bleeding' but this is not recommended
 ===========================================================
+```
 
 
-## wallet_balances
+## wallet_balances  
+
+```
 ===========================================================
 Function Name: wallet_balances
 -----------------------------------------------------------
@@ -1517,9 +1726,12 @@ Parameters:
  (1) Description: 
   The wallet UUID to check
 ===========================================================
+```
 
 
-## wallet_change_seed
+## wallet_change_seed  
+
+```
 ===========================================================
 Function Name: wallet_change_seed
 -----------------------------------------------------------
@@ -1544,9 +1756,12 @@ Parameters:
   file should consist of a single line with
   your seed in plaintext.
 ===========================================================
+```
 
 
-## wallet_change_seed_text
+## wallet_change_seed_text  
+
+```
 ===========================================================
 Function Name: wallet_change_seed_text
 -----------------------------------------------------------
@@ -1569,9 +1784,12 @@ Parameters:
  (2) Description: 
   The seed in plaintext. 
 ===========================================================
+```
 
 
-## wallet_contains
+## wallet_contains  
+
+```
 ===========================================================
 Function Name: wallet_contains
 -----------------------------------------------------------
@@ -1591,9 +1809,12 @@ Parameters:
  (2) Description: 
   The nano account address
 ===========================================================
+```
 
 
-## wallet_create
+## wallet_create  
+
+```
 ===========================================================
 Function Name: wallet_create
 -----------------------------------------------------------
@@ -1605,9 +1826,12 @@ Returns:  Wallet UUID
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## wallet_export
+## wallet_export  
+
+```
 ===========================================================
 Function Name: wallet_export
 -----------------------------------------------------------
@@ -1623,9 +1847,12 @@ Parameters:
  (1) Description: 
   The wallet UUID to export
 ===========================================================
+```
 
 
-## wallet_frontiers
+## wallet_frontiers  
+
+```
 ===========================================================
 Function Name: wallet_frontiers
 -----------------------------------------------------------
@@ -1643,9 +1870,12 @@ Parameters:
  (1) Description: 
   The wallet UUID to check for frontier-account pairs
 ===========================================================
+```
 
 
-## work_peer_add
+## work_peer_add  
+
+```
 ===========================================================
 Function Name: work_peer_add
 -----------------------------------------------------------
@@ -1666,9 +1896,12 @@ Parameters:
  (2) Description: 
   The work peer port number
 ===========================================================
+```
 
 
-## work_peer_clear_all
+## work_peer_clear_all  
+
+```
 ===========================================================
 Function Name: work_peer_clear_all
 -----------------------------------------------------------
@@ -1681,9 +1914,12 @@ Returns:  Text (success) or empty on failure.
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
-## work_peer_list
+## work_peer_list  
+
+```
 ===========================================================
 Function Name: work_peer_list
 -----------------------------------------------------------
@@ -1697,5 +1933,6 @@ Returns:  JSON from the node RPC
 -----------------------------------------------------------
 Parameters:
 ===========================================================
+```
 
 
